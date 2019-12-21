@@ -77,7 +77,9 @@ OBS: No layout mostrado acima houveram alguns erros na elaboração dos campos.
 
 4) Disseminar formulário para entrada padrão de dados
 
-Para se padronizar a entrada de dados deve-se usar o seguinte formulário:
+Para se padronizar a entrada de dados deve-se usar um formulário no qual as respostas correspondam aos seguintes campos:
+
+https://drive.google.com/open?id=1K8ti1x8yLIVJFGV_6mzBhV5qRBjTggEb
 
 
 
